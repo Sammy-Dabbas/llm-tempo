@@ -1,0 +1,22 @@
+{
+  "name": "llm-tempo",
+  "version": "0.1.0",
+  "description": "Learn and predict Claude Code task durations from real execution history",
+  "type": "module",
+  "bin": {
+    "llm-tempo": "./bin/setup.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/classify.test.mjs tests/estimate.test.mjs tests/history.test.mjs"
+  },
+  "keywords": ["llm", "claude", "time", "estimation", "hooks", "productivity"],
+  "author": "Sammy-Dabbas",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sammy-Dabbas/llm-tempo"
+  }
+}
